@@ -1,2 +1,3 @@
 1, student must have ID and user name
 2,student log in
+4.student view course
